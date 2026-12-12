@@ -63,7 +63,6 @@ void TextSystem::puts(int x,int y,u32 number,u32 nDigits){
 }
 
 void TextSystem::clean(int x,int y,u32 numSpaces){
-    int c;
     SCRBLOCK_ENTRY *dst= &se0[y*32+x];
 
     x=0;

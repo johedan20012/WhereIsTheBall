@@ -13,9 +13,9 @@ CreditsScreen::CreditsScreen()
 
     textLayer = new TextSystem(2,2,toncfontTiles,toncfontTilesLen);
     textLayer->puts(7,1,"Game programming");
-    textLayer->puts(10,3,"kevin20012");
+    textLayer->puts(10,3,"johedan20012");
     textLayer->puts(12,6,"Assets");
-    textLayer->puts(10,8,"kevin20012");
+    textLayer->puts(10,8,"johedan20012");
     textLayer->puts(1,17,"Made with devkitpro and\nfollowing Tonc tutorial.");
 }
 
